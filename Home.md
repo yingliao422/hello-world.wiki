@@ -7,6 +7,14 @@
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
+
+<details>
+  <summary>The title of the image group</summary><details>
+  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" name="image-name">
+  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" name="image-name">
+  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" name="image-name">
+</details>
+
 <div class="jumbotron text-center">
   <h1>My First Bootstrap Page</h1>
   <p>Resize this responsive page to see the effect!</p> 
