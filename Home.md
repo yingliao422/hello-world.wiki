@@ -1,9 +1,9 @@
-    <div class="controls">
-      <span class="pause"></span>
-      <span class="play"></span>
-      <span class="prev"></span>
-      <span class="next"></span>
-    </div>
+<div class="controls">
+  <span class="pause"></span>
+  <span class="play"></span>
+  <span class="prev"></span>
+  <span class="next"></span>
+</div>
 
 
 <div class="jumbotron text-center">
