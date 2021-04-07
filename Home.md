@@ -11,8 +11,11 @@
 <details>
   <summary>The title of the image group</summary>
   <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" name="image-1">
-  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" name="image-2">
-  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" name="image-3">
+</details>
+
+<details>
+  <summary>The title of the image group</summary>
+  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" name="image-1">
 </details>
 
 <div class="jumbotron text-center">
