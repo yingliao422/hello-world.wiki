@@ -9,10 +9,10 @@
 
 
 <details>
-  <summary>The title of the image group</summary><details>
-  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" name="image-name">
-  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" name="image-name">
-  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" name="image-name">
+  <summary>The title of the image group</summary>
+  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" name="image-1">
+  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" name="image-2">
+  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" name="image-3">
 </details>
 
 <div class="jumbotron text-center">
